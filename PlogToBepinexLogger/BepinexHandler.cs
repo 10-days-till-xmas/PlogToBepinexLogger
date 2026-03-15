@@ -4,7 +4,7 @@ using plog.Handlers;
 using plog.Models;
 using Logger = plog.Logger;
 
-namespace PlogToBepinexLogger.Patchers;
+namespace PlogToBepinexLogger;
 
 public sealed class BepinexHandler(ManualLogSource logger) : ILogHandler
 {
